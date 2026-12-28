@@ -1,0 +1,8 @@
+PyPDF2
+sentence-transformers
+chromadb
+transformers
+accelerate
+bitsandbytes
+gradio
+torch
