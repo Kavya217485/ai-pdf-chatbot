@@ -59,3 +59,10 @@ Add a license before reuse or redistribution. No license is specified yet.
 
 ### Chatbot Answer Generation
 ![AI PDF Chatbot Answer](./pdf-chatbot-answer.png)
+
+
+## Try the Project
+
+[Open AI PDF Chatbot in Google Colab](https://colab.research.google.com/github/Kavya217485/ai-pdf-chatbot/blob/main/AI_pdf_chatbot.ipynb)
+
+Run the notebook using a compatible GPU runtime to launch the chatbot.
