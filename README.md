@@ -55,7 +55,7 @@ Add a license before reuse or redistribution. No license is specified yet.
 ## Screenshots
 
 ### PDF Chatbot Interface
-![AI PDF Chatbot Interface](pdf-chatbot-interface.png)
+![AI PDF Chatbot Interface](./pdf-chatbot-interface.png)
 
 ### Chatbot Answer Generation
-![AI PDF Chatbot Answer](pdf-chatbot-answer.png)
+![AI PDF Chatbot Answer](./pdf-chatbot-answer.png)
